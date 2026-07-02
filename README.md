@@ -4,7 +4,7 @@ Details about my work, project, skills, what I am learning and if you want a ful
 
 ## 🔗 Live Demo
 
-👉 coming soon....
+👉  https://nitin-portfolio-p10e.onrender.com
 
 ## Features
 
