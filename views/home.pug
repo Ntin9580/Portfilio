@@ -1,0 +1,87 @@
+extends base.pug
+
+block scripts
+  script(src='/static/index.js')
+
+block style
+    style
+        include ../static/style.css
+
+block content
+    .container1 
+      nav#navbar
+        ul
+          li.nav-item
+            a(href="#box11") Home
+          li.nav-item
+            a(href="#aboutbox1") About
+          li.nav-item
+            a(href="#gymweb") Projects
+          li.nav-item
+            a(href="#contact") Contact
+      .box1 
+        #box11 
+          img(src="../static/images/webdevloper.jpg")
+        .box12 
+          h1 Hi, I'm Nitin
+          h1 Full Stack Web Developer
+
+      .about
+        #aboutbox1 
+          .aboutbox11
+            .image 
+              img(src="../static/images/skills.webp")
+            .skills 
+              h3 Skills 
+              p Frontend Development: HTML, CSS, JavaScript, Responsive Design
+              p Backend Development: Node.js, Express.js, MongoDB
+              p Tools: Git and GitHub, VS Code, Render Deployment
+          .aboutbox12
+            .image 
+              img(src="../static/images/learning.jpg")
+            .learning
+              h3 Learning 
+              p Currently Learning: Advanced JavaScript, Backend Architecture, Database Management, API Development, Full Stack Web Development
+              p Always improving my skills by building real-world projects
+
+        .aboutbox2 
+          #aboutbox21 
+            .image 
+              img(src="../static/images/about.png")
+            .abouts 
+              h3 About
+              p I am Nitin, a Full Stack Web Developer who loves building modern and responsive websites
+              p Focus on creating clean UI, functional backend systems and real-world web applications
+              p Learning new technologies and improving my development skills through projects
+
+          #aboutbox22 
+            .image 
+              img(src="../static/images/projects.avif")
+            .projects 
+              h3 Projects  
+              p Gym Website: Full-stack fitness website with Node.js,Express, Pug and MongoDB
+              p Portfolio Website: Personal developer portfolio with modern UIand animations
+              p More projects coming soon...
+
+        h1#gymweb Here is the project that I build (Gym-Website)
+        .container2 
+          .contbox1 
+            h2 A full stack gym website with dark red theme provided with plans from basic to premium, about page, services page, contact page, information about exercises and many more features
+            p.url ## 🔗 Live Demo  
+            a(href="https://gym-website-b7ph.onrender.com/")  https://gym-website-b7ph.onrender.com/
+          .contbox2 
+            .contimage 
+              img(src="../static/images/home.png")
+    .line 
+    #contact 
+      h1 Contact
+      p Currently looking for clients to make full stack websites for them with modern UI and animations. If you are interested in working with me, please feel free to reach out to me through my mobile.no or via email you call me or text me. I would be happy to discuss your project and how I can help bring your ideas to life.  
+      p roberthooknoob9580@gmail.com
+      p Mobile.no: 91+ 7376426350
+      .github 
+        img(src="../static/images/github.jpg")
+        a(href="https://github.com/Ntin9580") GitHub
+    .lineend
+
+        
+
